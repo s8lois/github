@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cours GitHub</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+
+    header {
+      background: #24292f;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    nav {
+      background: #0366d6;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      background: white;
+      margin: 25px auto;
+      padding: 25px;
+      width: 85%;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    h2 {
+      color: #0366d6;
+    }
+
+    code {
+      background: #eee;
+      padding: 5px;
+      border-radius: 5px;
+      display: block;
+      margin: 10px 0;
+    }
+
+    .box {
+      background: #eaf5ff;
+      padding: 15px;
+      border-left: 5px solid #0366d6;
+    }
+
+    footer {
+      text-align: center;
+      background: #24292f;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Apprendre GitHub facilement</h1>
+  <p>Un mini cours pour débutants en DevOps</p>
+</header>
+
+<nav>
+  <a href="#intro">Introduction</a>
+  <a href="#git">Git</a>
+  <a href="#github">GitHub</a>
+  <a href="#commandes">Commandes</a>
+  <a href="#exo">Exercice</a>
+</nav>
+
+<section id="intro">
+  <h2>1. C’est quoi GitHub ?</h2>
+  <p>
+    GitHub est une plateforme en ligne qui permet de stocker,
+    partager et gérer le code d’un projet.
+  </p>
+
+  <div class="box">
+    Exemple : si tu crées un site web, tu peux envoyer ton code sur GitHub
+    pour le sauvegarder et le partager avec d’autres développeurs.
+  </div>
+</section>
+
+<section id="git">
+  <h2>2. Différence entre Git et GitHub</h2>
+
+  <p><strong>Git</strong> est un outil installé sur ton ordinateur.</p>
+  <p><strong>GitHub</strong> est un site web où tu héberges ton code.</p>
+
+  <div class="box">
+    Git = outil de versionnement <br>
+    GitHub = plateforme en ligne
+  </div>
+</section>
+
+<section id="github">
+  <h2>3. Pourquoi utiliser GitHub ?</h2>
+
+  <ul>
+    <li>Sauvegarder son code</li>
+    <li>Travailler en équipe</li>
+    <li>Voir l’historique des modifications</li>
+    <li>Partager ses projets</li>
+    <li>Créer un portfolio professionnel</li>
+  </ul>
+</section>
+
+<section id="commandes">
+  <h2>4. Commandes Git importantes</h2>
+
+  <p>Initialiser un projet Git :</p>
+  <code>git init</code>
+
+  <p>Voir l’état du projet :</p>
+  <code>git status</code>
+
+  <p>Ajouter les fichiers :</p>
+  <code>git add .</code>
+
+  <p>Créer un commit :</p>
+  <code>git commit -m "premier commit"</code>
+
+  <p>Connecter le projet à GitHub :</p>
+  <code>git remote add origin URL_DU_REPO</code>
+
+  <p>Envoyer le code sur GitHub :</p>
+  <code>git push -u origin main</code>
+</section>
+
+<section id="exo">
+  <h2>5. Exercice pratique</h2>
+
+  <p>
+    Crée un projet appelé <strong>cours-github</strong>.
+    Mets ce fichier dedans, puis envoie-le sur GitHub.
+  </p>
+
+  <div class="box">
+    Objectif final : voir ton fichier <strong>index.html</strong>
+    dans ton repository GitHub.
+  </div>
+</section>
+
+<footer>
+  <p>Mini application créée pour apprendre GitHub</p>
+</footer>
+
+</body>
+</html>
